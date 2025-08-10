@@ -1,0 +1,659 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.4.14,
+* Autoprefixer: v10.4.7
+* Browsers: last 4 version
+*/
+
+:root{
+    --elementet:#3A86FF;
+    --backgroundet:black;
+    --shtes:white;
+}
+html{
+    overflow-x: hidden;
+}
+body{
+    background-color: var(--backgroundet);
+    margin:0;
+    padding-bottom: 0px;
+    padding-top: 0px;
+    overflow-x: hidden;
+    
+}
+.addmore{
+    display:-webkit-box;
+    display:-ms-flexbox;
+    display:flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+}
+.header{
+    background-color: rgba(0, 0, 255, 0.632);
+    overflow: hidden;
+    width: 100%;
+    top:0;
+    left:0;
+    right:0;
+    position: fixed;
+    height:70px;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    -webkit-transition: .2s linear;
+    -o-transition: .2s linear;
+    transition: .2s linear;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius:5px;
+    z-index:1111;
+}
+.header img{
+    width:150px;
+    height:150px;
+}
+.home{
+    width:100%;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    height:90vh;
+    font-family: "Smooch Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+   padding-top:50px;
+    color:var(--elementet);
+      text-shadow: 
+      
+    0 0 5px #00f,
+    0 0 10px #00f,
+    0 0 15px #00a,
+    0 0 20px #005,
+    0 0 30px #00f;
+    position: relative;
+    background-image: url('images/backcolor.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: left;
+    
+}
+.home p{
+    margin-left: 70px;
+    font-size:45px ;
+    width:350px;
+}
+.home img{
+    width:650px;
+    -webkit-filter: drop-shadow(2px 2px 2px var(--elementet));
+            filter: drop-shadow(2px 2px 2px var(--elementet));
+
+    height:650px;
+}
+.bardh{
+    color:white;
+}
+.reklam a img:hover{
+     -webkit-filter: invert(27%) sepia(94%) saturate(400%) hue-rotate(190deg) brightness(100%);
+             filter: invert(27%) sepia(94%) saturate(400%) hue-rotate(190deg) brightness(100%);
+}
+.reklam a img{
+    -webkit-filter: invert(1);
+            filter: invert(1);
+    width:30px;
+    -webkit-transition: .2s linear;
+    -o-transition: .2s linear;
+    transition: .2s linear;
+    height:30px;
+}
+.reklam{
+position: absolute;
+width:400px;
+height:35px;
+left:400px;
+top:90%;
+-webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+        justify-content: space-between;
+
+}
+.about{
+    height: 90vh;
+    width:100%;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    color:var(--elementet);
+    position: relative;
+     font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+    margin-top: 40px;
+
+
+}
+.about p{
+    width:300px;
+    font-size: 24px;
+    overflow: hidden;;
+    text-align: center;
+    margin-right: 75px;
+    height:500px;
+}
+.about .backlogo{
+    z-index: 0;
+    position: absolute;
+    width:350px;
+    height:500px;
+    left:45%;
+    opacity:0.5;
+}
+.about .fbaz{
+    width:600px;
+    height:500px;
+    border-radius: 2px;
+}
+.intro{
+    color:var(--shtes);
+    margin-left: 45%;
+    font-size:25px;
+}
+.sherbimet{
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    height:90vh;
+}
+.sherbimet .tekst{
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    height:100%;
+    width:40%;
+    font-size: 40px;
+    font-weight: bolder;
+    color:var(--shtes);
+}
+.sherbimet .tekst p{
+  
+    width:250px;
+    height:204px;
+}
+.ngjyr{
+    color:var(--elementet)
+}
+.kartatbox{
+    width:60%;
+    display: -ms-grid;
+    display: grid;
+    -ms-grid-columns: 1fr 10px 1fr 10px 1fr;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 500px; 
+    margin: 0 auto;
+    
+}
+.kart{
+    width:146px;
+    color:var(--shtes);
+    -webkit-transition: .2s linear;
+    -o-transition: .2s linear;
+    transition: .2s linear;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    overflow: hidden;
+    -ms-flex-pack: distribute;
+        justify-content: space-around;
+     font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    height:185px;
+    border:2px solid var(--elementet);
+    text-align: center;
+    border-radius: 4px;
+    cursor:pointer;
+
+}
+.kart img{
+    width:33px;
+    height:33px;
+
+}
+.kart .baztekst{
+    color:white;
+    font-size: 12px;
+    font-weight: lighter;
+    visibility:hidden;
+    -webkit-transition: .2s linear;
+    -o-transition: .2s linear;
+    transition: .2s linear;
+}
+.kart:hover .baztekst{
+    visibility: visible;
+
+}
+.kart:hover{
+    background-color: var(--elementet);
+    
+}
+.kart:hover   img{
+ -webkit-filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7500%) hue-rotate(180deg) brightness(100%) contrast(100%);
+         filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7500%) hue-rotate(180deg) brightness(100%) contrast(100%);
+}
+.kart:hover p span{
+    color:#003181;
+}
+.fotorek{
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    position: relative;
+}
+.fotorek .wrapper{
+    width:400px;
+    height:400px;
+}
+.wrapper {
+    overflow: hidden;
+}
+
+.wrapper img{
+    width:100%;
+    -webkit-transition: .3s linear;
+    -o-transition: .3s linear;
+    transition: .3s linear;
+    height:100%;
+}
+
+.wrapper img:hover{
+    -webkit-transform: scale(1.2);
+        -ms-transform: scale(1.2);
+            transform: scale(1.2);
+}
+.logosec{
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+}
+.logosec .wrapper { width:400px;
+height:400px;
+overflow: hidden;
+}
+.prezantim{
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    width:100%;
+    height:90vh;
+
+}
+.prezantim div{
+    width:50%;
+}
+.dprez{
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    gap:50px;
+    position: relative;
+    color:var(--shtes);
+    height:80%;
+    font-size: 30px;
+}
+.dprez p{
+    width:200px;
+    z-index: 11;
+}
+.dprez img{
+    position: absolute;
+    width:500px;
+    height:500px;
+    z-index: 0;
+    opacity: 0.5;
+}
+.dprez button{
+    width:145px;
+    height:35px;
+    background-color: var(--elementet);
+    border:none;
+    font-size: 16px;
+    border-radius: 5px;
+    -webkit-transition: .2s linear;
+    -o-transition: .2s linear;
+    transition: .2s linear;
+    cursor: pointer;
+    z-index: 1111;
+}
+.dprez button:hover{
+    background-color:#005;
+    color:var(--elementet);
+}
+.rated{
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    height:50%;
+
+}
+.rated div{
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    width:300px;
+    height:50px;
+}
+.rated .user{
+    width:40px;
+    height:40px;
+    border-radius: 100%;
+}
+.rated .starat {
+    width:40%;
+}
+.starat img{
+width:25px;
+height:25px;
+}
+.direktcontact{
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+     font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+    height:100vh;
+   
+}
+.direktcontact form{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    height:60%;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+}
+.direktcontact input{
+    background-color: transparent;
+    height:40px;
+    width: 300px;
+    color:var(--elementet);
+    outline:none;
+    border:none;
+    border-bottom: 2px solid var(--elementet);
+    padding-left: 10px;
+    
+
+}
+.direktcontact input::-webkit-input-placeholder{
+    color:var(--elementet);
+    font-size: 15px;
+}
+.direktcontact input::-moz-placeholder{
+    color:var(--elementet);
+    font-size: 15px;
+}
+.direktcontact input:-ms-input-placeholder{
+    color:var(--elementet);
+    font-size: 15px;
+}
+.direktcontact input::-ms-input-placeholder{
+    color:var(--elementet);
+    font-size: 15px;
+}
+.direktcontact input::placeholder{
+    color:var(--elementet);
+    font-size: 15px;
+}
+#buttonsub{
+    background-color: var(--elementet);
+    width:225px;
+    height:45px;
+    color:black;
+    font-size: 18px;
+    font-weight: bolder;
+    -webkit-transition: .2s linear;
+    -o-transition: .2s linear;
+    transition: .2s linear;
+    border:none;
+    border-radius: 5px;
+    cursor:pointer;
+}
+#buttonsub:hover{
+    background-color: #005;
+    color:white;
+}
+footer{
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    color:white;
+    gap:10px;
+    background-color: #0000FFA1;
+}
+footer .reklamfoot{
+     gap:25px;
+}
+footer .reklamfoot a img{
+   width:30px;
+   -webkit-transition: .2s linear;
+   -o-transition: .2s linear;
+   transition: .2s linear;
+   height:30px;
+}
+footer .reklamfoot a img:hover{
+    -webkit-filter: invert(1);
+            filter: invert(1);
+}
+
+/* Për tabletë dhe telefona me gjerësi deri 768px */
+@media (max-width: 768px) {
+  body {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .home {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    width: 100%;
+    height: 80vh;
+  }
+  .home p {
+    width: 70%;
+  
+   
+  }
+  .home .reklam {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    left: 40%;
+    top: 40%;
+    gap: 50px;
+  }
+  .home .logohome {
+    position: absolute;
+    top: 30%;
+  }
+  .about {
+    width: 100%;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    padding: 0;
+    height: 100vh;
+    margin: 0;
+  }
+  .about .fbaz {
+    height: 300px;
+    width: 90%;
+  }
+  .about p {
+    margin-left: 40%;
+  }
+  .about .backlogo {
+    display: none;
+  }
+  .sherbimet {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+  .sherbimet .tekst p {
+    width: 100%;
+    text-align: center;
+  }
+  .sherbimet .kart p {
+    visibility: visible;
+  }
+  .sherbimet div {
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    width: 100%;
+  }
+  .fotorek {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    gap: 25px;
+  }
+  .intro {
+    -ms-flex-item-align: center;
+        -ms-grid-row-align: center;
+        align-self: center;
+  }
+  .logosec {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    gap: 25px;
+  }
+  .prezantim {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+  .prezantim button {
+    color: white;
+  }
+  .direktcontact {
+    margin-top: 50px;
+  }
+}
+
+/* Për telefona më të vegjël (deri 480px) */
+@media (max-width: 480px) {
+  body {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .home p {
+    width: 90%;
+    font-size: 45px;
+  }
+  .about .fbaz {
+    height: 200px;
+    width: 100%;
+  }
+  .about p {
+    margin-left: 30%;
+    font-size: 0.9rem;
+  }
+  .sherbimet .tekst p {
+    font-size: 30px;
+  }
+  .sherbimet .kart {
+    padding: 10px;
+  }
+  .fotorek {
+    gap: 15px;
+  }
+  .logosec {
+    gap: 15px;
+  }
+  .prezantim button {
+    width: 100%;
+    font-size: 1.1rem;
+  }
+  .direktcontact {
+    margin-top: 30px;
+    padding: 0 10px;
+  }
+  .direktcontact input,
+  .direktcontact textarea {
+    font-size: 1rem;
+  }
+}
+
+/* Për tabletë më të mëdhenj dhe laptop (769px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .home p {
+    width: 80%;
+  }
+  .about p {
+    margin-left: 20%;
+  }
+  .about .fbaz {
+    height: 350px;
+    width: 85%;
+  }
+  .fotorek {
+    gap: 30px;
+  }
+  .logosec {
+    gap: 30px;
+  }
+  .prezantim button {
+    font-size: 1rem;
+  }
+}
